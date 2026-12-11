@@ -1,0 +1,7 @@
+# Block all crawlers while this is an unofficial concept preview.
+# When the owner approves launch, replace with:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://YOUR-DOMAIN/sitemap.xml
+User-agent: *
+Disallow: /
